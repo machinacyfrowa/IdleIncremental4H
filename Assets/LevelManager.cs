@@ -18,4 +18,8 @@ public class LevelManager : MonoBehaviour
     {
         cashDisplay.GetComponent<TextMeshProUGUI>().text = "Cash: " + cash;
     }
+    public void AddCash(int amount)
+    {
+        cash += amount;
+    }
 }
